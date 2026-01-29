@@ -1,0 +1,21 @@
+# Build outputs
+build/*.vvp
+build/*.vcd
+build/*.v
+*.vvp
+*.vcd
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
